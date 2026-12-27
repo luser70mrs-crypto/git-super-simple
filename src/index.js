@@ -1,2 +1,2 @@
 console.log("index.html");
-console.log("Version1");
+console.log("Version2");
